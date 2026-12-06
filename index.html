@@ -1110,6 +1110,22 @@
     js.async = true; js.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N3V8CSMH';
     document.head.appendChild(js);
   }
+  // Events are dropped without consent, so nothing is queued and replayed later
+  window.cbTrack = function(event, data){
+    if (!loaded) return;
+    window.dataLayer.push(Object.assign({ event: event }, data));
+  };
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (!a) return;
+    var number = a.getAttribute('href').slice(4);
+    var area = a.closest('[id], header, footer');
+    window.cbTrack('phone_click', {
+      phone_number: number,
+      phone_type: number === '+447460042286' ? 'demo' : 'office',
+      link_location: a.closest('.mob-cta') ? 'mobile_bar' : area ? (area.id || area.tagName.toLowerCase()) : 'page'
+    });
+  });
   banner.addEventListener('click', function(e){
     var v = e.target.getAttribute('data-consent');
     if (!v) return;
@@ -1180,6 +1196,8 @@
       config: { "layout": "month_view", "useSlotsViewOnSmallScreen": "true", "theme": "light" },
       calLink: "antek-automation/30min"
     });
+    // No attendee details are sent, only the fact of a booking
+    Cal.ns["30min"]("on", { action: "bookingSuccessfulV2", callback: function(){ window.cbTrack('booking_completed', { booking_type: '30min' }); } });
     Cal.ns["30min"]("ui", { "hideEventTypeDetails": false, "layout": "month_view", "theme": "light", "cssVarsPerTheme": { "light": { "cal-brand": "#ff5a36" } } });
   }
   var target = document.getElementById('my-cal-inline-30min');
