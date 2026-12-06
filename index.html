@@ -521,6 +521,9 @@
   .cookie-link{background:none; border:0; padding:0; color:inherit; font:inherit; text-decoration:underline; cursor:pointer}
   @media (max-width:620px){ .cookie{bottom:72px} }
 
+  /* Chat widget: stay out of the way of the cookie banner and the mobile CTA bar */
+  .cookie:not([hidden]) ~ #retell-widget-root{display:none !important}
+
   /* Mobile sticky CTA */
   .mob-cta{display:none}
 
@@ -1210,5 +1213,25 @@
   document.querySelectorAll('a[href="#book"]').forEach(function(a){ a.addEventListener('click', loadCal); });
 })();
 </script>
+<script>
+/* Lift the chat bubble above the mobile CTA bar. It sits in a shadow root, out of reach of page CSS. */
+(function(){
+  var tries = 0, timer = setInterval(function(){
+    var root = document.getElementById('retell-widget-root');
+    var shadow = root && root.firstElementChild && root.firstElementChild.shadowRoot;
+    if (shadow) {
+      var style = document.createElement('style');
+      style.textContent = '@media (max-width:620px){#widget-mount-point > [class*="_container_"]{bottom:76px !important}}';
+      shadow.appendChild(style);
+    }
+    if (shadow || ++tries > 100) clearInterval(timer);
+  }, 200);
+})();
+</script>
+<script id="retell-widget" src="https://dashboard.retellai.com/retell-widget-v2.js"
+  data-public-key="public_key_b96440ad931cbd5326e4d"
+  data-agent-id="agent_a03e3884dbe7f07839e1f82979"
+  data-title="Ask about CallsBooked"
+  data-color="#ff5a36" defer></script>
 </body>
 </html>
