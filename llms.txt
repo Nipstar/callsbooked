@@ -1,0 +1,50 @@
+# CallsBooked
+
+> CallsBooked is an AI receptionist for UK trades, built and run by Antek Automation in Andover, Hampshire. It answers calls in your business name 24/7, texts back missed callers, books jobs into your diary and sends review requests. It costs £395 a month with 500 call minutes included, no setup fee and no contract beyond month to month.
+
+## Key facts
+- Price: £395 a month, 500 call minutes included, extra minutes billed per minute
+- Setup fee: none. Contract: month to month
+- Area: United Kingdom
+- Diary: Google Calendar and Outlook; Jobber and ServiceM8 as options
+- Phone: 0333 038 9960. Live demo line: 07460 042286
+- Email: hello@antekautomation.com
+
+## Pages
+- [Home](https://callsbooked.co.uk/): features, missed-call calculator, pricing, FAQ, booking
+- [Antek Automation](https://www.antekautomation.com/): parent company
+
+## FAQ
+
+### Will customers know it is not a person?
+If they ask, it tells them. Most do not ask. They have a problem at the house and want someone booked. It sounds calm, takes the address, the problem and a time, and stops there.
+
+### Do I need a new phone number?
+No. You keep your existing number. Calls divert to CallsBooked when you cannot answer, or all the time if you prefer. Your vans, website and Google listing stay as they are.
+
+### What is missed call text-back?
+If a caller does not get through, say they ring off before it answers, they get a text straight away saying you have their call and inviting them to reply with what they need. The enquiry stays with you instead of going to the next firm. It is included in the £395.
+
+### What happens with a real emergency?
+You decide what counts as urgent. It takes the key details, flags it to you straight away, and can put the call through to you if you want it to. If you cannot take it, it books the earliest slot and tells the caller exactly when to expect you.
+
+### Does it quote prices?
+Only the prices or ranges you give it, and only if you want it to. The default is "they'll confirm the price when they see the job". It never makes up a number.
+
+### What does it actually say to my customers?
+Exactly what we agree with you. We write the call flow together first: the greeting, the questions, what counts as urgent, and when to book versus take a message. Nothing goes live until you have signed it off and heard it on your own job types.
+
+### Does it work with my diary?
+It books into Google Calendar and Outlook as standard. If you run your jobs in Jobber or ServiceM8, it can book straight into those instead. Something else? Tell us on the call and we will tell you straight whether we can connect it.
+
+### Why is there no setup fee?
+Because we want the decision to be simple. If it does not earn its keep in booked work, it is not worth having, and we would rather prove that than charge you to find out.
+
+### How many calls does £395 cover?
+500 call minutes a month are included. Most trade calls take two to four minutes, so that is well over a hundred calls. If you go over, extra minutes are billed per minute and we tell you before it happens, so there are no surprises on the bill.
+
+### Am I tied into a contract?
+No. It is month to month. Leave whenever it stops paying for itself.
+
+### Who is behind CallsBooked?
+Antek Automation, based at Chantry House, Andover, Hampshire. Antek builds AI receptionists, voice agents and automation for UK trades and small businesses, is a Certified Retell Gold Partner and an FSB member. You deal with Andy directly, not a call centre.
