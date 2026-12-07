@@ -1,9 +1,9 @@
 # CallsBooked
 
-> CallsBooked is an AI receptionist for UK trades, built and run by Antek Automation in Andover, Hampshire. It answers calls in your business name 24/7, texts back missed callers, books jobs into your diary and sends review requests. It costs £395 a month with 500 call minutes included, no setup fee and no contract beyond month to month.
+> CallsBooked is an AI receptionist for UK trades, built and run by Antek Automation in Andover, Hampshire. It answers calls in your business name 24/7, texts back missed callers, books jobs into your diary and sends review requests. It costs £395 a month, paid monthly in advance, with 500 call minutes included, no setup fee and no contract beyond month to month.
 
 ## Key facts
-- Price: £395 a month, 500 call minutes included, extra minutes billed per minute
+- Price: £395 a month, paid monthly in advance, 500 call minutes included, extra minutes billed per minute
 - Setup fee: none. Contract: month to month
 - Area: United Kingdom
 - Diary: Google Calendar and Outlook; Jobber and ServiceM8 as options
@@ -38,7 +38,7 @@ Exactly what we agree with you. We write the call flow together first: the greet
 It books into Google Calendar and Outlook as standard. If you run your jobs in Jobber or ServiceM8, it can book straight into those instead. Something else? Tell us on the call and we will tell you straight whether we can connect it.
 
 ### Why is there no setup fee?
-Because we want the decision to be simple. If it does not earn its keep in booked work, it is not worth having, and we would rather prove that than charge you to find out.
+Because we want the decision to be simple. If it does not earn its keep in booked work, it is not worth having, and we would rather prove that month by month than charge you a one-off fee on top. You pay the monthly £395 and nothing else to get started.
 
 ### How many calls does £395 cover?
 500 call minutes a month are included. Most trade calls take two to four minutes, so that is well over a hundred calls. If you go over, extra minutes are billed per minute and we tell you before it happens, so there are no surprises on the bill.
