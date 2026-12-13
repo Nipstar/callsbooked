@@ -12,7 +12,8 @@
 
 ## Pages
 - [Home](https://callsbooked.co.uk/): features, missed-call calculator, pricing, FAQ, booking
-- [Antek Automation](https://www.antekautomation.com/): parent company
+- [About](https://callsbooked.co.uk/about/): CallsBooked is built and run by Antek Automation, founded by Andy Norman
+- [Antek Automation](https://www.antekautomation.com): parent company
 
 ## FAQ
 
